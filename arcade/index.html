@@ -71,11 +71,11 @@ footer{text-align:center;color:var(--mut);padding:34px;border-top:1px solid #ff4
 <div class="stats"><div class="stat"><b id="sc">0</b><span>Score</span></div><div class="stat"><b id="cb">0</b><span>Combo</span></div><div class="stat"><b id="mx">x1</b><span>Multiplier</span></div><div class="stat"><b id="ac">100%</b><span>Accuracy</span></div></div>
 <div class="meter"><div id="rage"></div></div><div class="lbl"><span>Rage Meter</span><span>Fill it to ignite x2</span></div>
 <div id="stage"><canvas id="cv" width="900" height="600"></canvas><div id="lyric"></div>
-<div id="overlay"><h3 id="ot">Ready to Ignite?</h3><p id="op">Notes are generated from the beat of the song itself. Tap the lanes or press <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd>.</p><button class="btn" id="go">Loading song…</button></div></div>
+<div id="overlay"><h3 id="ot">Ready to Ignite?</h3><p id="op">Notes are generated from the beat of the song itself. Tap the lanes or press <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd>.</p><button class="btn" id="go">Loading song…</button></div></div>
 <div id="prog"><div id="pb"></div></div>
 </section>
 <section class="card"><h2>How to Play</h2><div class="how">
-<div><b>Hit the notes</b><br>Press the matching key (G H J K L) as a note crosses the glowing line. Closer to the line = more points.</div>
+<div><b>Hit the notes</b><br>Press the matching key (H J K L) as a note crosses the glowing line. Closer to the line = more points.</div>
 <div><b>Build the combo</b><br>Every 10 hits raises your multiplier up to x8. A miss resets the streak.</div>
 <div><b>Ignition Rage</b><br>Fill the rage bar to trigger a blaze: double points for a few seconds.</div></div></section>
 </main>
@@ -94,7 +94,7 @@ const SONG={
 const LYRICS=Object.entries(SONG).flatMap(([s,ls])=>ls.map(l=>[s.trim(),l]));
 
 /* ===== Config ===== */
-const KEYS=['g','h','j','k','l'], COLORS=['#ff2a6d','#ff4500','#ff8c00','#ffd000','#ffe566'];
+const KEYS=['h','j','k','l'], COLORS=['#ff2a6d','#ff4500','#ff8c00','#ffd000'];
 const LANES=KEYS.length, W=900, H=600, LW=W/LANES, HIT_Y=500, SPEED=420;
 const $=id=>document.getElementById(id), au=$('au'), cv=$('cv'), c=cv.getContext('2d');
 
