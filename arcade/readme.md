@@ -1,14 +1,14 @@
 # 🔥 Ignition Rush
 
-A rhythm game built around the **Ignition Rage Anthem**, made for the [Ignition Rage Stream Team](https://ignitionrage.github.io/index.html) site. Notes fall to the beat of the song, and you hit them in time to build combos and trigger Ignition Rage mode.
+A rhythm game built around the **Ignition Rage Anthem**, made for the [Ignition Rage Stream Team](https://ignitionrage.github.io/arcade/index.html) site. Notes fall to the beat of the song, and you hit them in time to build combos and trigger Ignition Rage mode.
 
-Everything lives in a single file: `ignition-rush.html` (HTML, CSS, JavaScript and the song itself, embedded).
+Everything lives in a single file: `index.html` (HTML, CSS, JavaScript and the song itself, embedded).
 
 ---
 
 ## Play
 
-1. Open `ignition-rush.html` in any modern browser (Chrome, Edge, Firefox, Safari).
+1. Open `index.html` in any modern browser (Chrome, Edge, Firefox, Safari).
 2. Wait for the button to change from *Loading song…* to **Start**.
 3. Press **Start** and hit the notes as they reach the glowing line.
 
